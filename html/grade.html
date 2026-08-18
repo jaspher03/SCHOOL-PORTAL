@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Grades | School Portal</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="../css/grade.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+    <!-- =================================
+         SIDEBAR
+    ================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="sidebar-logo">
+
+            <div class="logo-icon">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+            </div>
+
+            <div class="logo-text">
+
+                <h2>School</h2>
+
+                <span>PORTAL</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-nav">
+            <!-- Dashboard is outside the html folder -->
+            <a href="../dashboard.html" class="nav-link">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <!-- These are inside the same html folder -->
+            <a href="mySubjects.html" class="nav-link">
+                <i class="fa-solid fa-book-open"></i>
+                <span>My Subjects</span>
+            </a>
+
+            <a href="assignments.html" class="nav-link">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Assignments</span>
+            </a>
+
+            <a href="schedule.html" class="nav-link">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span>Schedule</span>
+            </a>
+
+            <a href="grade.html" class="nav-link">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Grades</span>
+            </a>
+
+            <a href="announcement.html" class="nav-link">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Announcements</span>
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                <i class="fa-solid fa-user"></i>
+                <span>My Profile</span>
+            </a>
+
+            <a href="settings.html" class="nav-link">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+        </nav>
+
+
+        <!-- LOGOUT -->
+
+        <div class="sidebar-bottom">
+
+            <a
+                href="index.html"
+                class="logout"
+            >
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </a>
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =================================
+         MAIN CONTENT
+    ================================== -->
+
+    <main class="main-content">
+
+
+        <!-- TOP HEADER -->
+
+        <header class="top-header">
+
+
+            <div class="search-box">
+
+                <i
+                    class="fa-solid fa-magnifying-glass"
+                ></i>
+
+                <input
+                    type="text"
+                    placeholder="Search anything..."
+                >
+
+            </div>
+
+
+            <div class="header-right">
+
+
+                <button class="notification-btn">
+
+                    <i
+                        class="fa-regular fa-bell"
+                    ></i>
+
+                    <span></span>
+
+                </button>
+
+
+                <div class="profile">
+
+
+                    <div class="profile-image">
+                        SP
+                    </div>
+
+
+                    <div class="profile-info">
+
+                        <strong>
+                            <p id="welcome"></p>
+                        </strong>
+
+                        <small>
+                            Computer Engineering
+                        </small>
+
+                    </div>
+
+
+                    <i
+                        class="fa-solid fa-chevron-down"
+                    ></i>
+
+
+                </div>
+
+
+            </div>
+
+
+        </header>
+
+
+
+        <!-- =================================
+             PAGE CONTENT
+        ================================== -->
+
+        <div class="content">
+
+
+            <!-- PAGE HEADER -->
+
+            <section class="page-header">
+
+
+                <div>
+
+                    <span class="page-label">
+                        ACADEMICS
+                    </span>
+
+                    <h1>
+                        My Grades
+                    </h1>
+
+                    <p>
+                        Track your academic performance and subject grades.
+                    </p>
+
+                </div>
+
+
+                <button class="download-button">
+
+                    <i
+                        class="fa-solid fa-download"
+                    ></i>
+
+                    Download Report
+
+                </button>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 GRADE SUMMARY
+            ================================== -->
+
+            <section class="grade-summary">
+
+
+                <!-- GPA -->
+
+                <div class="summary-card gpa-card">
+
+
+                    <div class="summary-icon">
+
+                        <i
+                            class="fa-solid fa-graduation-cap"
+                        ></i>
+
+                    </div>
+
+
+                    <div class="summary-content">
+
+                        <span>
+                            Current GPA
+                        </span>
+
+                        <h2>
+                            1.75
+                        </h2>
+
+                        <small>
+                            Excellent Performance
+                        </small>
+
+                    </div>
+
+
+                    <div class="gpa-circle">
+
+                        <span>
+                            92%
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- AVERAGE -->
+
+                <div class="summary-card">
+
+
+                    <div class="summary-icon blue">
+
+                        <i
+                            class="fa-solid fa-chart-line"
+                        ></i>
+
+                    </div>
+
+
+                    <div class="summary-content">
+
+                        <span>
+                            General Average
+                        </span>
+
+                        <h2>
+                            92.4
+                        </h2>
+
+                        <small class="positive">
+                            <i
+                                class="fa-solid fa-arrow-up"
+                            ></i>
+
+                            2.4% from last term
+
+                        </small>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- SUBJECTS -->
+
+                <div class="summary-card">
+
+
+                    <div class="summary-icon purple">
+
+                        <i
+                            class="fa-solid fa-book"
+                        ></i>
+
+                    </div>
+
+
+                    <div class="summary-content">
+
+                        <span>
+                            Total Subjects
+                        </span>
+
+                        <h2>
+                            6
+                        </h2>
+
+                        <small>
+                            18 Units
+                        </small>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- PASSED -->
+
+                <div class="summary-card">
+
+
+                    <div class="summary-icon green">
+
+                        <i
+                            class="fa-solid fa-circle-check"
+                        ></i>
+
+                    </div>
+
+
+                    <div class="summary-content">
+
+                        <span>
+                            Passed Subjects
+                        </span>
+
+                        <h2>
+                            6 / 6
+                        </h2>
+
+                        <small class="positive">
+                            100% Passed
+                        </small>
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 SEMESTER SELECTOR
+            ================================== -->
+
+            <section class="semester-bar">
+
+
+                <div>
+
+                    <span>
+                        Academic Period
+                    </span>
+
+                    <h3>
+                        Second Semester • AY 2026–2027
+                    </h3>
+
+                </div>
+
+
+                <select>
+
+                    <option>
+                        Second Semester
+                    </option>
+
+                    <option>
+                        First Semester
+                    </option>
+
+                    <option>
+                        Summer Term
+                    </option>
+
+                </select>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 SUBJECT GRADES
+            ================================== -->
+
+            <section class="grades-section">
+
+
+                <div class="section-header">
+
+
+                    <div>
+
+                        <h2>
+                            Subject Grades
+                        </h2>
+
+                        <p>
+                            Your grades for the current semester.
+                        </p>
+
+                    </div>
+
+
+                    <span class="updated">
+                        Last updated: Aug 16, 2026
+                    </span>
+
+
+                </div>
+
+
+
+                <!-- TABLE -->
+
+                <div class="table-container">
+
+
+                    <table>
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    SUBJECT
+                                </th>
+
+                                <th>
+                                    UNITS
+                                </th>
+
+                                <th>
+                                    PRELIM
+                                </th>
+
+                                <th>
+                                    MIDTERM
+                                </th>
+
+                                <th>
+                                    FINAL
+                                </th>
+
+                                <th>
+                                    FINAL GRADE
+                                </th>
+
+                                <th>
+                                    STATUS
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+
+                            <!-- WEB DEVELOPMENT -->
+
+                            <tr>
+
+
+                                <td>
+
+                                    <div class="subject-cell">
+
+                                        <div class="subject-icon blue">
+                                            <i
+                                                class="fa-solid fa-code"
+                                            ></i>
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Web Development
+                                            </strong>
+
+                                            <span>
+                                                CPE 301
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    3
+                                </td>
+
+
+                                <td>
+                                    90
+                                </td>
+
+
+                                <td>
+                                    93
+                                </td>
+
+
+                                <td>
+                                    95
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="grade-excellent">
+                                        93
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="passed">
+                                        Passed
+                                    </span>
+
+                                </td>
+
+
+                            </tr>
+
+
+
+                            <!-- PHYSICS -->
+
+                            <tr>
+
+
+                                <td>
+
+                                    <div class="subject-cell">
+
+                                        <div class="subject-icon purple">
+                                            <i
+                                                class="fa-solid fa-atom"
+                                            ></i>
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                General Physics
+                                            </strong>
+
+                                            <span>
+                                                PHY 201
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    3
+                                </td>
+
+
+                                <td>
+                                    88
+                                </td>
+
+
+                                <td>
+                                    91
+                                </td>
+
+
+                                <td>
+                                    92
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="grade-good">
+                                        91
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="passed">
+                                        Passed
+                                    </span>
+
+                                </td>
+
+
+                            </tr>
+
+
+
+                            <!-- COMPUTER ARCHITECTURE -->
+
+                            <tr>
+
+
+                                <td>
+
+                                    <div class="subject-cell">
+
+                                        <div class="subject-icon red">
+                                            <i
+                                                class="fa-solid fa-microchip"
+                                            ></i>
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Computer Architecture
+                                            </strong>
+
+                                            <span>
+                                                CPE 302
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    3
+                                </td>
+
+
+                                <td>
+                                    92
+                                </td>
+
+
+                                <td>
+                                    94
+                                </td>
+
+
+                                <td>
+                                    96
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="grade-excellent">
+                                        94
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="passed">
+                                        Passed
+                                    </span>
+
+                                </td>
+
+
+                            </tr>
+
+
+
+                            <!-- ENGINEERING MATH -->
+
+                            <tr>
+
+
+                                <td>
+
+                                    <div class="subject-cell">
+
+                                        <div class="subject-icon orange">
+                                            <i
+                                                class="fa-solid fa-calculator"
+                                            ></i>
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Engineering Mathematics
+                                            </strong>
+
+                                            <span>
+                                                MATH 301
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    3
+                                </td>
+
+
+                                <td>
+                                    87
+                                </td>
+
+
+                                <td>
+                                    90
+                                </td>
+
+
+                                <td>
+                                    91
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="grade-good">
+                                        90
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="passed">
+                                        Passed
+                                    </span>
+
+                                </td>
+
+
+                            </tr>
+
+
+
+                            <!-- DATABASE -->
+
+                            <tr>
+
+
+                                <td>
+
+                                    <div class="subject-cell">
+
+                                        <div class="subject-icon green">
+                                            <i
+                                                class="fa-solid fa-database"
+                                            ></i>
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Database Systems
+                                            </strong>
+
+                                            <span>
+                                                CPE 304
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    3
+                                </td>
+
+
+                                <td>
+                                    94
+                                </td>
+
+
+                                <td>
+                                    95
+                                </td>
+
+
+                                <td>
+                                    96
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="grade-excellent">
+                                        95
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="passed">
+                                        Passed
+                                    </span>
+
+                                </td>
+
+
+                            </tr>
+
+
+
+                            <!-- ETHICS -->
+
+                            <tr>
+
+
+                                <td>
+
+                                    <div class="subject-cell">
+
+                                        <div class="subject-icon teal">
+                                            <i
+                                                class="fa-solid fa-scale-balanced"
+                                            ></i>
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Engineering Ethics
+                                            </strong>
+
+                                            <span>
+                                                ETH 201
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    3
+                                </td>
+
+
+                                <td>
+                                    91
+                                </td>
+
+
+                                <td>
+                                    92
+                                </td>
+
+
+                                <td>
+                                    94
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="grade-excellent">
+                                        93
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="passed">
+                                        Passed
+                                    </span>
+
+                                </td>
+
+
+                            </tr>
+
+
+                        </tbody>
+
+
+                    </table>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 PERFORMANCE
+            ================================== -->
+
+            <section class="performance-grid">
+
+
+                <!-- PERFORMANCE CARD -->
+
+                <div class="performance-card">
+
+
+                    <div class="performance-header">
+
+                        <div>
+
+                            <h2>
+                                Academic Performance
+                            </h2>
+
+                            <p>
+                                Your overall performance this semester.
+                            </p>
+
+                        </div>
+
+                        <i
+                            class="fa-solid fa-chart-simple"
+                        ></i>
+
+                    </div>
+
+
+                    <div class="performance-content">
+
+
+                        <div class="progress-item">
+
+                            <div>
+
+                                <span>
+                                    Assignments
+                                </span>
+
+                                <strong>
+                                    94%
+                                </strong>
+
+                            </div>
+
+                            <div class="progress-bar">
+
+                                <span
+                                    style="width: 94%"
+                                ></span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="progress-item">
+
+                            <div>
+
+                                <span>
+                                    Quizzes
+                                </span>
+
+                                <strong>
+                                    91%
+                                </strong>
+
+                            </div>
+
+                            <div class="progress-bar">
+
+                                <span
+                                    style="width: 91%"
+                                ></span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="progress-item">
+
+                            <div>
+
+                                <span>
+                                    Exams
+                                </span>
+
+                                <strong>
+                                    89%
+                                </strong>
+
+                            </div>
+
+                            <div class="progress-bar">
+
+                                <span
+                                    style="width: 89%"
+                                ></span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="progress-item">
+
+                            <div>
+
+                                <span>
+                                    Projects
+                                </span>
+
+                                <strong>
+                                    96%
+                                </strong>
+
+                            </div>
+
+                            <div class="progress-bar">
+
+                                <span
+                                    style="width: 96%"
+                                ></span>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ACHIEVEMENT CARD -->
+
+                <div class="achievement-card">
+
+
+                    <div class="achievement-icon">
+
+                        <i
+                            class="fa-solid fa-trophy"
+                        ></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            CURRENT PERFORMANCE
+                        </span>
+
+                        <h2>
+                            Excellent!
+                        </h2>
+
+                        <p>
+                            Keep up the great work.
+                            Your grades are above the
+                            required academic standard.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+        </div>
+
+
+    </main>
+
+
+</div>
+
+<script src="../js/dashboard.js"></script>
+</body>
+</html>

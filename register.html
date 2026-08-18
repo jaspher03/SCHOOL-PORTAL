@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration</title>
+
+    <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+
+    <main class="register-container">
+        <!-- LEFT SIDE -->
+        <section class="welcome-section">
+            <div class="school-logo">
+                🎓
+            </div>
+            <h1>Join Our School</h1>
+            <p>
+                Create your student account and
+                access your academic information
+                and school services.
+            </p>
+            <div class="school-message">
+                Learn • Grow • Succeed
+            </div>
+        </section>
+
+        <!-- RIGHT SIDE -->
+        <section class="register-section">
+            <div class="register-card">
+                <h2>Create Account</h2>
+                <p class="subtitle">
+                    Register your student account
+                </p>
+
+                <form action="#" method="POST">
+                    <!-- NAME -->
+                    <div class="name-row">
+                        <div class="input-group">
+                            <label for="first-name">
+                                First Name
+                            </label>
+                            <input
+                                type="text"
+                                id="first-name"
+                                name="first_name"
+                                placeholder="First name"
+                                required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="last-name">
+                                Last Name
+                            </label>
+                            <input
+                                type="text"
+                                id="last-name"
+                                name="last_name"
+                                placeholder="Last name"
+                                required>
+                        </div>
+                    </div>
+
+                    <!-- STUDENT ID -->
+                    <div class="input-group">
+                        <label for="student-id">
+                            Student ID
+                        </label>
+                        <input
+                            type="text"
+                            id="student-id"
+                            name="student_id"
+                            placeholder="2026-00000"
+                            required>
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="input-group">
+                        <label for="email">
+                            School Email
+                        </label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="student@school.edu"
+                            required>
+                    </div>
+
+                    <!-- PASSWORD -->
+                    <div class="input-group">
+                        <label for="password">
+                            Password
+                        </label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a password"
+                            required>
+                    </div>
+
+                    <!-- CONFIRM PASSWORD -->
+                    <div class="input-group">
+                        <label for="confirm-password">
+                            Confirm Password
+                        </label>
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirm_password"
+                            placeholder="Confirm password"
+                            required>
+                    </div>
+
+                    <!-- TERMS -->
+                    <label class="terms">
+                        <input
+                            type="checkbox"
+                            required>
+                        <span>
+                            I agree to the school's
+                            <a href="#">
+                                terms and conditions
+                            </a>.
+                        </span>
+                    </label>
+
+                    <!-- REGISTER BUTTON -->
+                    <button type="submit">
+                        Create Account
+                    </button>
+                </form>
+
+                <!-- LOGIN LINK -->
+                <p class="login-link">
+                    Already have an account?
+                    <a href="index.html">
+                        Login
+                    </a>
+                </p>
+            </div>
+        </section>
+    </main>
+    <script src="js/register.js"></script>
+</body>
+</html>

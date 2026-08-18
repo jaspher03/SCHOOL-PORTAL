@@ -1,0 +1,1205 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Inter", sans-serif;
+
+    background: #f5f7fb;
+
+    color: #111827;
+}
+
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard {
+    min-height: 100vh;
+
+    display: flex;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    width: 260px;
+
+    min-height: 100vh;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #111827;
+
+    color: white;
+
+    z-index: 1000;
+}
+
+
+.sidebar-logo {
+    height: 85px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 0 25px;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,0.07);
+}
+
+
+.logo-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #2563eb;
+
+    font-size: 20px;
+}
+
+
+.logo-text h2 {
+    font-size: 18px;
+}
+
+
+.logo-text span {
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: #9ca3af;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.sidebar-nav {
+    flex: 1;
+
+    padding: 30px 15px;
+}
+
+
+.nav-title {
+    padding: 0 15px;
+
+    margin-bottom: 12px;
+
+    color: #6b7280;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+}
+
+
+.second-title {
+    margin-top: 30px;
+}
+
+
+.nav-link {
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 0 15px;
+
+    margin-bottom: 5px;
+
+    border-radius: 10px;
+
+    color: #9ca3af;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: 0.25s;
+
+    position: relative;
+}
+
+
+.nav-link:hover {
+    color: white;
+
+    background:
+        rgba(255,255,255,0.06);
+}
+
+
+.nav-link.active {
+    color: white;
+
+    background: #2563eb;
+
+    box-shadow:
+        0 8px 20px
+        rgba(37,99,235,0.25);
+}
+
+
+.nav-link i {
+    width: 20px;
+
+    text-align: center;
+}
+
+
+.notification {
+    margin-left: auto;
+
+    min-width: 22px;
+    height: 22px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #ef4444;
+
+    color: white;
+
+    font-size: 10px;
+}
+
+
+/* =========================
+   LOGOUT
+========================= */
+
+.sidebar-bottom {
+    padding: 20px 15px;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,0.07);
+}
+
+
+.logout {
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 0 15px;
+
+    border-radius: 10px;
+
+    color: #9ca3af;
+
+    text-decoration: none;
+
+    font-size: 14px;
+}
+
+
+.logout:hover {
+    color: #f87171;
+
+    background:
+        rgba(239,68,68,0.08);
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main-content {
+    flex: 1;
+
+    margin-left: 260px;
+
+    min-width: 0;
+}
+
+
+/* =========================
+   TOP HEADER
+========================= */
+
+.top-header {
+    height: 85px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 35px;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    background: white;
+
+    border-bottom:
+        1px solid #e5e7eb;
+}
+
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-box {
+    width: 300px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 0 15px;
+
+    border-radius: 10px;
+
+    background: #f5f7fb;
+
+    color: #9ca3af;
+}
+
+
+.search-box input {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   HEADER RIGHT
+========================= */
+
+.header-right {
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+
+.notification-btn {
+    width: 40px;
+    height: 40px;
+
+    position: relative;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #f5f7fb;
+
+    color: #6b7280;
+}
+
+
+.notification-btn span {
+    width: 7px;
+    height: 7px;
+
+    position: absolute;
+
+    top: 9px;
+    right: 10px;
+
+    border-radius: 50%;
+
+    background: #ef4444;
+
+    border: 2px solid white;
+}
+
+
+.profile {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.profile-image {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #dbeafe;
+
+    color: #2563eb;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+.profile-info {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.profile-info strong {
+    font-size: 13px;
+}
+
+
+.profile-info small {
+    color: #9ca3af;
+
+    font-size: 10px;
+}
+
+
+.profile > i {
+    color: #9ca3af;
+
+    font-size: 10px;
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+
+.content {
+    padding: 35px;
+}
+
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.page-header {
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+
+.page-label {
+    color: #2563eb;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+
+.page-header h1 {
+    margin: 7px 0;
+
+    font-size: 30px;
+}
+
+
+.page-header p {
+    color: #6b7280;
+
+    font-size: 13px;
+}
+
+
+.today-button {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 11px 16px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #2563eb;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   WEEK NAVIGATION
+========================= */
+
+.week-navigation {
+    min-height: 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 20px;
+
+    padding: 12px;
+
+    background: white;
+
+    border: 1px solid #eef0f4;
+
+    border-radius: 13px;
+}
+
+
+.week-arrow {
+    width: 35px;
+    height: 35px;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 8px;
+
+    background: white;
+
+    color: #6b7280;
+
+    cursor: pointer;
+}
+
+
+.week-arrow:hover {
+    background: #2563eb;
+
+    color: white;
+
+    border-color: #2563eb;
+}
+
+
+.week-info {
+    text-align: center;
+}
+
+
+.week-info h2 {
+    font-size: 14px;
+
+    margin-bottom: 4px;
+}
+
+
+.week-info span {
+    color: #9ca3af;
+
+    font-size: 10px;
+}
+
+
+/* =========================
+   SCHEDULE CONTAINER
+========================= */
+
+.schedule-container {
+    display: grid;
+
+    grid-template-columns: 75px repeat(7, minmax(130px, 1fr));
+
+    overflow-x: auto;
+
+    background: white;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 14px;
+
+    min-width: 1000px;
+}
+
+
+/* =========================
+   TIME COLUMN
+========================= */
+
+.time-column {
+    background: #fafafa;
+
+    border-right: 1px solid #e5e7eb;
+}
+
+
+.time-header {
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #9ca3af;
+
+    font-size: 9px;
+
+    font-weight: 700;
+}
+
+
+.time-slot {
+    height: 80px;
+
+    display: flex;
+
+    justify-content: center;
+
+    padding-top: 10px;
+
+    color: #9ca3af;
+
+    font-size: 9px;
+
+    border-top: 1px solid #f0f0f0;
+}
+
+
+/* =========================
+   DAY COLUMN
+========================= */
+
+.day-column {
+    min-width: 130px;
+
+    border-right: 1px solid #e5e7eb;
+}
+
+
+.day-column:last-child {
+    border-right: none;
+}
+
+
+.day-header {
+    height: 65px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+.day-header span {
+    color: #9ca3af;
+
+    font-size: 9px;
+
+    font-weight: 700;
+}
+
+
+.day-header strong {
+    font-size: 16px;
+}
+
+
+.day-header small {
+    position: absolute;
+
+    top: 7px;
+    right: 8px;
+
+    color: #2563eb;
+
+    font-size: 7px;
+
+    font-weight: 700;
+}
+
+
+/* TODAY */
+
+.day-column.today .day-header {
+    background: #eff6ff;
+
+    color: #2563eb;
+}
+
+
+.day-column.today .day-header span {
+    color: #2563eb;
+}
+
+
+/* =========================
+   DAY BODY
+========================= */
+
+.day-body {
+    height: 880px;
+
+    position: relative;
+
+    padding: 0 7px;
+
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            transparent 0,
+            transparent 79px,
+            #f0f0f0 80px
+        );
+}
+
+
+/* =========================
+   CLASS CARDS
+========================= */
+
+.class-card {
+    position: absolute;
+
+    left: 7px;
+    right: 7px;
+
+    padding: 10px;
+
+    border-radius: 8px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+    font-size: 9px;
+}
+
+
+.class-card strong {
+    font-size: 10px;
+
+    line-height: 1.3;
+}
+
+
+.class-card span {
+    color: #6b7280;
+
+    font-size: 8px;
+}
+
+
+.class-card small {
+    color: #6b7280;
+
+    font-size: 8px;
+}
+
+
+/* =========================
+   SUBJECT COLORS
+========================= */
+
+.class-card.web {
+    top: 80px;
+
+    height: 145px;
+
+    background: #eff6ff;
+
+    border-left: 3px solid #2563eb;
+
+    color: #1d4ed8;
+}
+
+
+.class-card.physics {
+    top: 160px;
+
+    height: 145px;
+
+    background: #f5f3ff;
+
+    border-left: 3px solid #7c3aed;
+
+    color: #6d28d9;
+}
+
+
+.class-card.math {
+    top: 320px;
+
+    height: 145px;
+
+    background: #fff7ed;
+
+    border-left: 3px solid #ea580c;
+
+    color: #c2410c;
+}
+
+
+.class-card.database {
+    top: 400px;
+
+    height: 145px;
+
+    background: #ecfdf5;
+
+    border-left: 3px solid #059669;
+
+    color: #047857;
+}
+
+
+.class-card.architecture {
+    top: 80px;
+
+    height: 145px;
+
+    background: #fef2f2;
+
+    border-left: 3px solid #dc2626;
+
+    color: #b91c1c;
+}
+
+
+/* =========================
+   NO CLASS
+========================= */
+
+.no-class {
+    height: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    color: #d1d5db;
+
+    font-size: 9px;
+}
+
+
+.no-class i {
+    font-size: 20px;
+}
+
+
+/* =========================
+   UPCOMING SECTION
+========================= */
+
+.upcoming-section {
+    margin-top: 25px;
+
+    padding: 25px;
+
+    background: white;
+
+    border: 1px solid #eef0f4;
+
+    border-radius: 14px;
+}
+
+
+.section-title {
+    margin-bottom: 20px;
+}
+
+
+.section-title h2 {
+    font-size: 17px;
+
+    margin-bottom: 5px;
+}
+
+
+.section-title p {
+    color: #9ca3af;
+
+    font-size: 10px;
+}
+
+
+/* =========================
+   UPCOMING LIST
+========================= */
+
+.upcoming-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+.upcoming-card {
+    min-height: 75px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 15px 20px;
+
+    border: 1px solid #eef0f4;
+
+    border-radius: 10px;
+}
+
+
+.upcoming-time {
+    min-width: 55px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+
+.upcoming-time strong {
+    font-size: 17px;
+}
+
+
+.upcoming-time span {
+    color: #9ca3af;
+
+    font-size: 8px;
+}
+
+
+.upcoming-line {
+    width: 3px;
+
+    height: 40px;
+
+    border-radius: 10px;
+
+    background: #2563eb;
+}
+
+
+.upcoming-info {
+    flex: 1;
+}
+
+
+.subject-label {
+    color: #2563eb;
+
+    font-size: 8px;
+
+    font-weight: 700;
+}
+
+
+.upcoming-info h3 {
+    margin: 4px 0;
+
+    font-size: 13px;
+}
+
+
+.upcoming-info p {
+    color: #9ca3af;
+
+    font-size: 9px;
+}
+
+
+.class-status {
+    padding: 6px 10px;
+
+    border-radius: 20px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-size: 8px;
+
+    font-weight: 600;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 220px;
+    }
+
+
+    .main-content {
+        margin-left: 220px;
+    }
+
+
+    .content {
+        padding: 25px;
+    }
+
+
+    .top-header {
+        padding: 0 25px;
+    }
+
+
+    .search-box {
+        width: 230px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+    .sidebar {
+        width: 70px;
+    }
+
+
+    .sidebar-logo {
+        justify-content: center;
+
+        padding: 0;
+    }
+
+
+    .logo-text {
+        display: none;
+    }
+
+
+    .nav-title {
+        display: none;
+    }
+
+
+    .nav-link {
+        justify-content: center;
+
+        padding: 0;
+    }
+
+
+    .nav-link span:not(.notification) {
+        display: none;
+    }
+
+
+    .notification {
+        position: absolute;
+
+        top: 5px;
+        right: 5px;
+
+        min-width: 16px;
+        height: 16px;
+
+        font-size: 8px;
+    }
+
+
+    .logout {
+        justify-content: center;
+
+        padding: 0;
+    }
+
+
+    .logout span {
+        display: none;
+    }
+
+
+    .main-content {
+        margin-left: 70px;
+    }
+
+
+    .top-header {
+        height: 75px;
+
+        padding: 0 15px;
+    }
+
+
+    .search-box {
+        width: 40px;
+
+        padding: 0;
+
+        justify-content: center;
+
+        background: transparent;
+    }
+
+
+    .search-box input {
+        display: none;
+    }
+
+
+    .profile-info,
+    .profile > i {
+        display: none;
+    }
+
+
+    .content {
+        padding: 20px 15px;
+    }
+
+
+    .page-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+
+    .page-header h1 {
+        font-size: 25px;
+    }
+
+
+    .week-info h2 {
+        font-size: 12px;
+    }
+
+
+    /*
+       Allow the schedule to scroll
+       horizontally on phones.
+    */
+
+    .schedule-container {
+        overflow-x: auto;
+    }
+
+
+    .upcoming-section {
+        padding: 18px;
+    }
+
+
+    .upcoming-card {
+        align-items: flex-start;
+
+        flex-wrap: wrap;
+    }
+
+
+    .class-status {
+        margin-left: 73px;
+    }
+
+}

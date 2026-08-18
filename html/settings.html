@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | School Portal</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/settings.css">
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+    <!-- =================================
+         SIDEBAR
+    ================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="sidebar-logo">
+
+            <div class="logo-icon">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+            </div>
+
+            <div class="logo-text">
+
+                <h2>School</h2>
+
+                <span>PORTAL</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-nav">
+            <!-- Dashboard is outside the html folder -->
+<a href="../dashboard.html" class="nav-link">
+    <i class="fa-solid fa-chart-pie"></i>
+    <span>Dashboard</span>
+</a>
+
+<!-- These are inside the same html folder -->
+<a href="mySubjects.html" class="nav-link">
+    <i class="fa-solid fa-book-open"></i>
+    <span>My Subjects</span>
+</a>
+
+<a href="assignments.html" class="nav-link">
+    <i class="fa-solid fa-file-lines"></i>
+    <span>Assignments</span>
+</a>
+
+<a href="schedule.html" class="nav-link">
+    <i class="fa-solid fa-calendar-days"></i>
+    <span>Schedule</span>
+</a>
+
+<a href="grade.html" class="nav-link">
+    <i class="fa-solid fa-chart-line"></i>
+    <span>Grades</span>
+</a>
+
+<a href="announcement.html" class="nav-link">
+    <i class="fa-solid fa-bullhorn"></i>
+    <span>Announcements</span>
+</a>
+
+<a href="profile.html" class="nav-link">
+    <i class="fa-solid fa-user"></i>
+    <span>My Profile</span>
+</a>
+
+<a href="settings.html" class="nav-link">
+    <i class="fa-solid fa-gear"></i>
+    <span>Settings</span>
+</a>
+        </nav>
+
+
+        <!-- LOGOUT -->
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html" class="logout">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </a>
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =================================
+         MAIN CONTENT
+    ================================== -->
+
+    <main class="main-content">
+
+
+        <!-- TOP HEADER -->
+
+        <header class="top-header">
+
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    placeholder="Search anything..."
+                >
+
+            </div>
+
+
+            <div class="header-right">
+
+
+                <button class="notification-btn">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span></span>
+
+                </button>
+
+
+                <div class="profile">
+
+
+                    <div class="profile-image">
+                       SP
+                    </div>
+
+
+                    <div class="profile-info">
+
+                        <strong>
+                            <p id="welcome"></p>
+                        </strong>
+
+                        <small>
+                            Computer Engineering
+                        </small>
+
+                    </div>
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </div>
+
+
+            </div>
+
+
+        </header>
+
+
+
+        <!-- =================================
+             CONTENT
+        ================================== -->
+
+        <div class="content">
+
+
+            <!-- PAGE HEADER -->
+
+            <section class="page-header">
+
+
+                <div>
+
+                    <span class="page-label">
+                        ACCOUNT
+                    </span>
+
+                    <h1>
+                        Settings
+                    </h1>
+
+                    <p>
+                        Manage your account preferences and portal settings.
+                    </p>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 SETTINGS LAYOUT
+            ================================== -->
+
+            <div class="settings-layout">
+
+
+                <!-- =========================
+                     SETTINGS MENU
+                ========================== -->
+
+                <aside class="settings-menu">
+
+
+                    <button class="setting-tab active">
+
+                        <i class="fa-solid fa-sliders"></i>
+
+                        <span>
+                            General
+                        </span>
+
+                    </button>
+
+
+                    <button class="setting-tab">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                        <span>
+                            Notifications
+                        </span>
+
+                    </button>
+
+
+                    <button class="setting-tab">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <span>
+                            Security
+                        </span>
+
+                    </button>
+
+
+                    <button class="setting-tab">
+
+                        <i class="fa-solid fa-palette"></i>
+
+                        <span>
+                            Appearance
+                        </span>
+
+                    </button>
+
+
+                    <button class="setting-tab">
+
+                        <i class="fa-solid fa-globe"></i>
+
+                        <span>
+                            Language
+                        </span>
+
+                    </button>
+
+
+                </aside>
+
+
+
+                <!-- =========================
+                     SETTINGS CONTENT
+                ========================== -->
+
+                <section class="settings-content">
+
+
+                    <!-- =========================
+                         GENERAL SETTINGS
+                    ========================== -->
+
+                    <div class="settings-card">
+
+
+                        <div class="settings-heading">
+
+                            <div class="settings-icon blue">
+
+                                <i class="fa-solid fa-sliders"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <h2>
+                                    General Settings
+                                </h2>
+
+                                <p>
+                                    Manage your basic account preferences.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="setting-row">
+
+
+                            <div class="setting-info">
+
+                                <strong>
+                                    Student Name
+                                </strong>
+
+                                <span>
+                                    Juan Dela Cruz
+                                </span>
+
+                            </div>
+
+
+                            <button class="small-button">
+                                Edit
+                            </button>
+
+
+                        </div>
+
+
+
+                        <div class="setting-row">
+
+
+                            <div class="setting-info">
+
+                                <strong>
+                                    Email Address
+                                </strong>
+
+                                <span>
+                                    juan@student.edu
+                                </span>
+
+                            </div>
+
+
+                            <button class="small-button">
+                                Edit
+                            </button>
+
+
+                        </div>
+
+
+
+                        <div class="setting-row">
+
+
+                            <div class="setting-info">
+
+                                <strong>
+                                    Student ID
+                                </strong>
+
+                                <span>
+                                    2026-00125
+                                </span>
+
+                            </div>
+
+
+                            <span class="locked">
+
+                                <i class="fa-solid fa-lock"></i>
+
+                                Locked
+
+                            </span>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =========================
+                         NOTIFICATIONS
+                    ========================== -->
+
+                    <div class="settings-card">
+
+
+                        <div class="settings-heading">
+
+                            <div class="settings-icon purple">
+
+                                <i class="fa-regular fa-bell"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <h2>
+                                    Notifications
+                                </h2>
+
+                                <p>
+                                    Choose which notifications you want to receive.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="setting-row">
+
+
+                            <div class="setting-info">
+
+                                <strong>
+                                    Assignment Notifications
+                                </strong>
+
+                                <span>
+                                    Get notified when assignments are posted.
+                                </span>
+
+                            </div>
+
+
+                            <label class="switch">
+
+                                <input
+                                    type="checkbox"
+                                    checked
+                                >
+
+                                <span class="slider"></span>
+
+                            </label>
+
+
+                        </div>
+
+
+
+                        <div class="setting-row">
+
+
+                            <div class="setting-info">
+
+                                <strong>
+                                    Grade Notifications
+                                </strong>
+
+                                <span>
+                                    Receive notifications when new grades are available.
+                                </span>
+
+                            </div>
+
+
+                            <label class="switch">
+
+                                <input
+                                    type="checkbox"
+                                    checked
+                                >
+
+                                <span class="slider"></span>
+
+                            </label>
+
+
+                        </div>
+
+
+
+                        <div class="setting-row">
+
+
+                            <div class="setting-info">
+
+                                <strong>
+                                    School Announcements
+                                </strong>
+
+                                <span>
+                                    Receive important school announcements.
+                                </span>
+
+                            </div>
+
+
+                            <label class="switch">
+
+                                <input
+                                    type="checkbox"
+                                    checked
+                                >
+
+                                <span class="slider"></span>
+
+                            </label>
+
+
+                        </div>
+
+
+
+                        <div class="setting-row">
+
+
+                            <div class="setting-info">
+
+                                <strong>
+                                    Email Notifications
+                                </strong>
+
+                                <span>
+                                    Send important updates to your email.
+                                </span>
+
+                            </div>
+
+
+                            <label class="switch">
+
+                                <input
+                                    type="checkbox"
+                                >
+
+                                <span class="slider"></span>
+
+                            </label>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =========================
+                         SECURITY
+                    ========================== -->
+
+                    <div class="settings-card">
+
+
+                        <div class="settings-heading">
+
+                            <div class="settings-icon green">
+
+                                <i class="fa-solid fa-shield-halved"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <h2>
+                                    Security
+                                </h2>
+
+                                <p>
+                                    Manage your account security.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="security-row">
+
+
+                            <div class="security-icon">
+
+                                <i class="fa-solid fa-key"></i>
+
+                            </div>
+
+
+                            <div class="setting-info">
+
+                                <strong>
+                                    Password
+                                </strong>
+
+                                <span>
+                                    Last changed 30 days ago.
+                                </span>
+
+                            </div>
+
+
+                            <button class="small-button">
+                                Change
+                            </button>
+
+
+                        </div>
+
+
+
+                        <div class="security-row">
+
+
+                            <div class="security-icon">
+
+                                <i class="fa-solid fa-mobile-screen"></i>
+
+                            </div>
+
+
+                            <div class="setting-info">
+
+                                <strong>
+                                    Two-Factor Authentication
+                                </strong>
+
+                                <span>
+                                    Add an extra layer of security to your account.
+                                </span>
+
+                            </div>
+
+
+                            <label class="switch">
+
+                                <input
+                                    type="checkbox"
+                                >
+
+                                <span class="slider"></span>
+
+                            </label>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =========================
+                         APPEARANCE
+                    ========================== -->
+
+                    <div class="settings-card">
+
+
+                        <div class="settings-heading">
+
+                            <div class="settings-icon orange">
+
+                                <i class="fa-solid fa-palette"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <h2>
+                                    Appearance
+                                </h2>
+
+                                <p>
+                                    Customize how the portal looks.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="theme-options">
+
+
+                            <div class="theme-option selected">
+
+                                <div class="theme-preview light-preview">
+
+                                    <div class="preview-sidebar"></div>
+
+                                    <div class="preview-content">
+
+                                        <span></span>
+
+                                        <span></span>
+
+                                        <span></span>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="theme-label">
+
+                                    <span>
+                                        Light
+                                    </span>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div class="theme-option">
+
+                                <div class="theme-preview dark-preview">
+
+                                    <div class="preview-sidebar"></div>
+
+                                    <div class="preview-content">
+
+                                        <span></span>
+
+                                        <span></span>
+
+                                        <span></span>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="theme-label">
+
+                                    <span>
+                                        Dark
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div class="theme-option">
+
+                                <div class="theme-preview system-preview">
+
+                                    <div class="preview-sidebar"></div>
+
+                                    <div class="preview-content">
+
+                                        <span></span>
+
+                                        <span></span>
+
+                                        <span></span>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="theme-label">
+
+                                    <span>
+                                        System Default
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =========================
+                         LANGUAGE
+                    ========================== -->
+
+                    <div class="settings-card">
+
+
+                        <div class="settings-heading">
+
+                            <div class="settings-icon red">
+
+                                <i class="fa-solid fa-globe"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <h2>
+                                    Language & Region
+                                </h2>
+
+                                <p>
+                                    Choose your preferred language and region.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="setting-row">
+
+
+                            <div class="setting-info">
+
+                                <strong>
+                                    Language
+                                </strong>
+
+                                <span>
+                                    English
+                                </span>
+
+                            </div>
+
+
+                            <select>
+
+                                <option>
+                                    English
+                                </option>
+
+                                <option>
+                                    Filipino
+                                </option>
+
+                            </select>
+
+
+                        </div>
+
+
+
+                        <div class="setting-row">
+
+
+                            <div class="setting-info">
+
+                                <strong>
+                                    Time Zone
+                                </strong>
+
+                                <span>
+                                    Your local time zone
+                                </span>
+
+                            </div>
+
+
+                            <select>
+
+                                <option>
+                                    GMT+8 — Philippine Time
+                                </option>
+
+                            </select>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =========================
+                         DANGER ZONE
+                    ========================== -->
+
+                    <div class="danger-card">
+
+
+                        <div class="danger-icon">
+
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+
+                        </div>
+
+
+                        <div class="danger-info">
+
+                            <h2>
+                                Account Actions
+                            </h2>
+
+                            <p>
+                                Logging out will end your current session.
+                            </p>
+
+                        </div>
+
+
+                        <button class="logout-button">
+
+                            <i class="fa-solid fa-right-from-bracket"></i>
+
+                            Logout
+
+                        </button>
+
+
+                    </div>
+
+
+
+                    <!-- SAVE BUTTON -->
+
+                    <div class="save-container">
+
+                        <button class="cancel-button">
+                            Cancel
+                        </button>
+
+                        <button class="save-button">
+
+                            <i class="fa-solid fa-check"></i>
+
+                            Save Changes
+
+                        </button>
+
+                    </div>
+
+
+                </section>
+
+
+            </div>
+
+
+        </div>
+
+
+    </main>
+
+
+</div>
+
+<script src="../js/dashboard.js"></script>
+</body>
+</html>

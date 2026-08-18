@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>My Subjects | School Portal</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- Subjects CSS -->
+    <link
+        rel="stylesheet"
+        href="../css/mySubjects.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         DASHBOARD
+    ========================== -->
+
+    <div class="dashboard">
+
+
+        <!-- =========================
+             SIDEBAR
+        ========================== -->
+
+        <aside class="sidebar">
+
+
+            <!-- LOGO -->
+
+            <div class="sidebar-logo">
+
+                <div class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <div class="logo-text">
+
+                    <h2>School</h2>
+
+                    <span>PORTAL</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="sidebar-nav">
+                <!-- Dashboard is outside the html folder -->
+<a href="../dashboard.html" class="nav-link">
+    <i class="fa-solid fa-chart-pie"></i>
+    <span>Dashboard</span>
+</a>
+
+<!-- These are inside the same html folder -->
+<a href="mySubjects.html" class="nav-link ">
+    <i class="fa-solid fa-book-open"></i>
+    <span>My Subjects</span>
+</a>
+
+<a href="assignments.html" class="nav-link">
+    <i class="fa-solid fa-file-lines"></i>
+    <span>Assignments</span>
+</a>
+
+<a href="schedule.html" class="nav-link">
+    <i class="fa-solid fa-calendar-days"></i>
+    <span>Schedule</span>
+</a>
+
+<a href="grade.html" class="nav-link">
+    <i class="fa-solid fa-chart-line"></i>
+    <span>Grades</span>
+</a>
+
+<a href="announcement.html" class="nav-link">
+    <i class="fa-solid fa-bullhorn"></i>
+    <span>Announcements</span>
+</a>
+
+<a href="profile.html" class="nav-link">
+    <i class="fa-solid fa-user"></i>
+    <span>My Profile</span>
+</a>
+
+<a href="settings.html" class="nav-link">
+    <i class="fa-solid fa-gear"></i>
+    <span>Settings</span>
+</a>
+            </nav>
+
+
+            <!-- LOGOUT -->
+
+            <div class="sidebar-bottom">
+
+                <a
+                    href="index.html"
+                    class="logout"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Logout</span>
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =========================
+             MAIN CONTENT
+        ========================== -->
+
+        <main class="main-content">
+
+
+            <!-- =========================
+                 TOP HEADER
+            ========================== -->
+
+            <header class="top-header">
+
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        placeholder="Search anything..."
+                    >
+
+                </div>
+
+
+                <div class="header-right">
+
+
+                    <button class="notification-btn">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                        <span></span>
+
+                    </button>
+
+
+                    <div class="profile">
+
+                        <div class="profile-image">
+                            SP
+                        </div>
+
+                        <div class="profile-info">
+
+                            <strong>
+                                <p id="welcome"></p>
+                            </strong>
+
+                            <small>
+                                Computer Engineering
+                            </small>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- =========================
+                 PAGE CONTENT
+            ========================== -->
+
+            <div class="content">
+
+
+                <!-- PAGE HEADER -->
+
+                <section class="page-header">
+
+                    <div>
+
+                        <span class="page-label">
+                            ACADEMICS
+                        </span>
+
+                        <h1>
+                            My Subjects
+                        </h1>
+
+                        <p>
+                            View your enrolled subjects,
+                            instructors, schedules, and progress.
+                        </p>
+
+                    </div>
+
+
+                    <div class="semester-select">
+
+                        <label for="semester">
+                            Semester
+                        </label>
+
+                        <select id="semester">
+
+                            <option>
+                                1st Semester 2026–2027
+                            </option>
+
+                            <option>
+                                2nd Semester 2026–2027
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </section>
+
+
+                <!-- =========================
+                     OVERVIEW
+                ========================== -->
+
+                <section class="overview-grid">
+
+
+                    <div class="overview-card">
+
+                        <div class="overview-icon blue">
+
+                            <i class="fa-solid fa-book"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Enrolled Subjects
+                            </span>
+
+                            <h2>
+                                8
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="overview-card">
+
+                        <div class="overview-icon purple">
+
+                            <i class="fa-solid fa-layer-group"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Total Units
+                            </span>
+
+                            <h2>
+                                24
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="overview-card">
+
+                        <div class="overview-icon green">
+
+                            <i class="fa-solid fa-chart-line"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Average Progress
+                            </span>
+
+                            <h2>
+                                84%
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                </section>
+
+
+                <!-- =========================
+                     SUBJECT SECTION
+                ========================== -->
+
+                <section class="subjects-section">
+
+
+                    <div class="section-heading">
+
+                        <div>
+
+                            <h2>
+                                Enrolled Subjects
+                            </h2>
+
+                            <p>
+                                Your subjects for this semester
+                            </p>
+
+                        </div>
+
+
+                        <div class="subject-search">
+
+                            <i
+                                class="fa-solid fa-magnifying-glass"
+                            ></i>
+
+                            <input
+                                type="text"
+                                placeholder="Search subject..."
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SUBJECT GRID -->
+
+                    <div class="subjects-grid">
+
+
+                        <!-- SUBJECT 1 -->
+
+                        <article class="subject-card">
+
+
+                            <div class="subject-card-top">
+
+                                <div class="subject-icon blue">
+
+                                    <i class="fa-solid fa-code"></i>
+
+                                </div>
+
+                                <span class="units">
+                                    3 Units
+                                </span>
+
+                            </div>
+
+
+                            <div class="subject-title">
+
+                                <span>
+                                    CPE 301
+                                </span>
+
+                                <h3>
+                                    Web Development
+                                </h3>
+
+                                <p>
+                                    Computer Engineering
+                                </p>
+
+                            </div>
+
+
+                            <div class="subject-details">
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-user"
+                                    ></i>
+
+                                    <span>
+                                        Prof. Santos
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-clock"
+                                    ></i>
+
+                                    <span>
+                                        Mon & Wed • 8:00 AM
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-location-dot"
+                                    ></i>
+
+                                    <span>
+                                        Computer Lab 2
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="progress-section">
+
+                                <div class="progress-info">
+
+                                    <span>
+                                        Course Progress
+                                    </span>
+
+                                    <strong>
+                                        85%
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="progress">
+
+                                    <div
+                                        class="progress-bar blue-progress"
+                                    ></div>
+
+                                </div>
+
+                            </div>
+
+
+                            <a
+                                href="#"
+                                class="view-subject"
+                            >
+
+                                View Subject
+
+                                <i
+                                    class="fa-solid fa-arrow-right"
+                                ></i>
+
+                            </a>
+
+                        </article>
+
+
+                        <!-- SUBJECT 2 -->
+
+                        <article class="subject-card">
+
+
+                            <div class="subject-card-top">
+
+                                <div class="subject-icon purple">
+
+                                    <i class="fa-solid fa-atom"></i>
+
+                                </div>
+
+                                <span class="units">
+                                    3 Units
+                                </span>
+
+                            </div>
+
+
+                            <div class="subject-title">
+
+                                <span>
+                                    PHY 201
+                                </span>
+
+                                <h3>
+                                    General Physics
+                                </h3>
+
+                                <p>
+                                    Engineering Mathematics
+                                </p>
+
+                            </div>
+
+
+                            <div class="subject-details">
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-user"
+                                    ></i>
+
+                                    <span>
+                                        Prof. Garcia
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-clock"
+                                    ></i>
+
+                                    <span>
+                                        Tue & Thu • 10:00 AM
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-location-dot"
+                                    ></i>
+
+                                    <span>
+                                        Room 204
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="progress-section">
+
+                                <div class="progress-info">
+
+                                    <span>
+                                        Course Progress
+                                    </span>
+
+                                    <strong>
+                                        72%
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="progress">
+
+                                    <div
+                                        class="progress-bar purple-progress"
+                                    ></div>
+
+                                </div>
+
+                            </div>
+
+
+                            <a
+                                href="#"
+                                class="view-subject"
+                            >
+
+                                View Subject
+
+                                <i
+                                    class="fa-solid fa-arrow-right"
+                                ></i>
+
+                            </a>
+
+                        </article>
+
+
+                        <!-- SUBJECT 3 -->
+
+                        <article class="subject-card">
+
+
+                            <div class="subject-card-top">
+
+                                <div class="subject-icon green">
+
+                                    <i class="fa-solid fa-microchip"></i>
+
+                                </div>
+
+                                <span class="units">
+                                    3 Units
+                                </span>
+
+                            </div>
+
+
+                            <div class="subject-title">
+
+                                <span>
+                                    CPE 302
+                                </span>
+
+                                <h3>
+                                    Computer Architecture
+                                </h3>
+
+                                <p>
+                                    Computer Engineering
+                                </p>
+
+                            </div>
+
+
+                            <div class="subject-details">
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-user"
+                                    ></i>
+
+                                    <span>
+                                        Prof. Reyes
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-clock"
+                                    ></i>
+
+                                    <span>
+                                        Mon & Fri • 1:00 PM
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-location-dot"
+                                    ></i>
+
+                                    <span>
+                                        Room 301
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="progress-section">
+
+                                <div class="progress-info">
+
+                                    <span>
+                                        Course Progress
+                                    </span>
+
+                                    <strong>
+                                        91%
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="progress">
+
+                                    <div
+                                        class="progress-bar green-progress"
+                                    ></div>
+
+                                </div>
+
+                            </div>
+
+
+                            <a
+                                href="#"
+                                class="view-subject"
+                            >
+
+                                View Subject
+
+                                <i
+                                    class="fa-solid fa-arrow-right"
+                                ></i>
+
+                            </a>
+
+                        </article>
+
+
+                        <!-- SUBJECT 4 -->
+
+                        <article class="subject-card">
+
+
+                            <div class="subject-card-top">
+
+                                <div class="subject-icon orange">
+
+                                    <i class="fa-solid fa-calculator"></i>
+
+                                </div>
+
+                                <span class="units">
+                                    3 Units
+                                </span>
+
+                            </div>
+
+
+                            <div class="subject-title">
+
+                                <span>
+                                    MATH 301
+                                </span>
+
+                                <h3>
+                                    Engineering Mathematics
+                                </h3>
+
+                                <p>
+                                    Mathematics
+                                </p>
+
+                            </div>
+
+
+                            <div class="subject-details">
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-user"
+                                    ></i>
+
+                                    <span>
+                                        Prof. Cruz
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-clock"
+                                    ></i>
+
+                                    <span>
+                                        Tue & Thu • 1:00 PM
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-location-dot"
+                                    ></i>
+
+                                    <span>
+                                        Room 105
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="progress-section">
+
+                                <div class="progress-info">
+
+                                    <span>
+                                        Course Progress
+                                    </span>
+
+                                    <strong>
+                                        78%
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="progress">
+
+                                    <div
+                                        class="progress-bar orange-progress"
+                                    ></div>
+
+                                </div>
+
+                            </div>
+
+
+                            <a
+                                href="#"
+                                class="view-subject"
+                            >
+
+                                View Subject
+
+                                <i
+                                    class="fa-solid fa-arrow-right"
+                                ></i>
+
+                            </a>
+
+                        </article>
+
+
+                        <!-- SUBJECT 5 -->
+
+                        <article class="subject-card">
+
+
+                            <div class="subject-card-top">
+
+                                <div class="subject-icon red">
+
+                                    <i class="fa-solid fa-network-wired"></i>
+
+                                </div>
+
+                                <span class="units">
+                                    3 Units
+                                </span>
+
+                            </div>
+
+
+                            <div class="subject-title">
+
+                                <span>
+                                    CPE 303
+                                </span>
+
+                                <h3>
+                                    Computer Networks
+                                </h3>
+
+                                <p>
+                                    Computer Engineering
+                                </p>
+
+                            </div>
+
+
+                            <div class="subject-details">
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-user"
+                                    ></i>
+
+                                    <span>
+                                        Prof. Mendoza
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-clock"
+                                    ></i>
+
+                                    <span>
+                                        Wednesday • 3:00 PM
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-location-dot"
+                                    ></i>
+
+                                    <span>
+                                        Computer Lab 1
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="progress-section">
+
+                                <div class="progress-info">
+
+                                    <span>
+                                        Course Progress
+                                    </span>
+
+                                    <strong>
+                                        88%
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="progress">
+
+                                    <div
+                                        class="progress-bar red-progress"
+                                    ></div>
+
+                                </div>
+
+                            </div>
+
+
+                            <a
+                                href="#"
+                                class="view-subject"
+                            >
+
+                                View Subject
+
+                                <i
+                                    class="fa-solid fa-arrow-right"
+                                ></i>
+
+                            </a>
+
+                        </article>
+
+
+                        <!-- SUBJECT 6 -->
+
+                        <article class="subject-card">
+
+
+                            <div class="subject-card-top">
+
+                                <div class="subject-icon teal">
+
+                                    <i class="fa-solid fa-database"></i>
+
+                                </div>
+
+                                <span class="units">
+                                    3 Units
+                                </span>
+
+                            </div>
+
+
+                            <div class="subject-title">
+
+                                <span>
+                                    CPE 304
+                                </span>
+
+                                <h3>
+                                    Database Systems
+                                </h3>
+
+                                <p>
+                                    Computer Engineering
+                                </p>
+
+                            </div>
+
+
+                            <div class="subject-details">
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-user"
+                                    ></i>
+
+                                    <span>
+                                        Prof. Villanueva
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-clock"
+                                    ></i>
+
+                                    <span>
+                                        Friday • 8:00 AM
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    <i
+                                        class="fa-solid fa-location-dot"
+                                    ></i>
+
+                                    <span>
+                                        Computer Lab 3
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="progress-section">
+
+                                <div class="progress-info">
+
+                                    <span>
+                                        Course Progress
+                                    </span>
+
+                                    <strong>
+                                        81%
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="progress">
+
+                                    <div
+                                        class="progress-bar teal-progress"
+                                    ></div>
+
+                                </div>
+
+                            </div>
+
+
+                            <a
+                                href="#"
+                                class="view-subject"
+                            >
+
+                                View Subject
+
+                                <i
+                                    class="fa-solid fa-arrow-right"
+                                ></i>
+
+                            </a>
+
+                        </article>
+
+
+                    </div>
+
+                </section>
+
+            </div>
+        </main>
+    </div>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

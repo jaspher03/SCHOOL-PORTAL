@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Schedule | School Portal</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="../css/schedule.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+    <!-- =================================
+         SIDEBAR
+    ================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="sidebar-logo">
+
+            <div class="logo-icon">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+            </div>
+
+            <div class="logo-text">
+
+                <h2>School</h2>
+
+                <span>PORTAL</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-nav">
+            <!-- Dashboard is outside the html folder -->
+<a href="../dashboard.html" class="nav-link">
+    <i class="fa-solid fa-chart-pie"></i>
+    <span>Dashboard</span>
+</a>
+
+<!-- These are inside the same html folder -->
+<a href="mySubjects.html" class="nav-link">
+    <i class="fa-solid fa-book-open"></i>
+    <span>My Subjects</span>
+</a>
+
+<a href="assignments.html" class="nav-link">
+    <i class="fa-solid fa-file-lines"></i>
+    <span>Assignments</span>
+</a>
+
+<a href="schedule.html" class="nav-link">
+    <i class="fa-solid fa-calendar-days"></i>
+    <span>Schedule</span>
+</a>
+
+<a href="grade.html" class="nav-link">
+    <i class="fa-solid fa-chart-line"></i>
+    <span>Grades</span>
+</a>
+
+<a href="announcement.html" class="nav-link">
+    <i class="fa-solid fa-bullhorn"></i>
+    <span>Announcements</span>
+</a>
+
+<a href="profile.html" class="nav-link">
+    <i class="fa-solid fa-user"></i>
+    <span>My Profile</span>
+</a>
+
+<a href="settings.html" class="nav-link">
+    <i class="fa-solid fa-gear"></i>
+    <span>Settings</span>
+</a>
+        </nav>
+
+
+        <!-- LOGOUT -->
+
+        <div class="sidebar-bottom">
+
+            <a
+                href="index.html"
+                class="logout"
+            >
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </a>
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =================================
+         MAIN CONTENT
+    ================================== -->
+
+    <main class="main-content">
+
+
+        <!-- TOP HEADER -->
+
+        <header class="top-header">
+
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    placeholder="Search anything..."
+                >
+
+            </div>
+
+
+            <div class="header-right">
+
+
+                <button class="notification-btn">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span></span>
+
+                </button>
+
+
+                <div class="profile">
+
+
+                    <div class="profile-image">
+                        SP
+                    </div>
+
+
+                    <div class="profile-info">
+
+                        <strong>
+                            <p id="welcome"></p>
+                        </strong>
+
+                        <small>
+                            Computer Engineering
+                        </small>
+
+                    </div>
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </div>
+
+
+            </div>
+
+
+        </header>
+
+
+
+        <!-- =================================
+             PAGE CONTENT
+        ================================== -->
+
+        <div class="content">
+
+
+            <!-- PAGE HEADER -->
+
+            <section class="page-header">
+
+
+                <div>
+
+                    <span class="page-label">
+                        ACADEMICS
+                    </span>
+
+                    <h1>
+                        Class Schedule
+                    </h1>
+
+                    <p>
+                        View your weekly classes and academic activities.
+                    </p>
+
+                </div>
+
+
+                <button class="today-button">
+
+                    <i class="fa-solid fa-calendar-day"></i>
+
+                    Today
+
+                </button>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 WEEK NAVIGATION
+            ================================== -->
+
+            <section class="week-navigation">
+
+
+                <button class="week-arrow">
+
+                    <i class="fa-solid fa-chevron-left"></i>
+
+                </button>
+
+
+                <div class="week-info">
+
+                    <h2>
+                        August 17 – August 23, 2026
+                    </h2>
+
+                    <span>
+                        2nd Semester • Week 6
+                    </span>
+
+                </div>
+
+
+                <button class="week-arrow">
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </button>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 SCHEDULE
+            ================================== -->
+
+            <section class="schedule-container">
+
+
+                <!-- TIME COLUMN -->
+
+                <div class="time-column">
+
+                    <div class="time-header">
+                        TIME
+                    </div>
+
+
+                    <div class="time-slot">
+                        7:00 AM
+                    </div>
+
+
+                    <div class="time-slot">
+                        8:00 AM
+                    </div>
+
+
+                    <div class="time-slot">
+                        9:00 AM
+                    </div>
+
+
+                    <div class="time-slot">
+                        10:00 AM
+                    </div>
+
+
+                    <div class="time-slot">
+                        11:00 AM
+                    </div>
+
+
+                    <div class="time-slot">
+                        12:00 PM
+                    </div>
+
+
+                    <div class="time-slot">
+                        1:00 PM
+                    </div>
+
+
+                    <div class="time-slot">
+                        2:00 PM
+                    </div>
+
+
+                    <div class="time-slot">
+                        3:00 PM
+                    </div>
+
+
+                    <div class="time-slot">
+                        4:00 PM
+                    </div>
+
+
+                    <div class="time-slot">
+                        5:00 PM
+                    </div>
+
+                </div>
+
+
+
+                <!-- MONDAY -->
+
+                <div class="day-column">
+
+
+                    <div class="day-header">
+
+                        <span>
+                            MON
+                        </span>
+
+                        <strong>
+                            17
+                        </strong>
+
+                    </div>
+
+
+                    <div class="day-body">
+
+
+                        <div class="class-card web">
+
+                            <strong>
+                                Web Development
+                            </strong>
+
+                            <span>
+                                8:00 AM – 10:00 AM
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Lab 204
+                            </span>
+
+                            <small>
+                                Prof. Santos
+                            </small>
+
+                        </div>
+
+
+                        <div class="class-card math">
+
+                            <strong>
+                                Engineering Math
+                            </strong>
+
+                            <span>
+                                1:00 PM – 3:00 PM
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Room 301
+                            </span>
+
+                            <small>
+                                Prof. Reyes
+                            </small>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TUESDAY -->
+
+                <div class="day-column">
+
+
+                    <div class="day-header">
+
+                        <span>
+                            TUE
+                        </span>
+
+                        <strong>
+                            18
+                        </strong>
+
+                    </div>
+
+
+                    <div class="day-body">
+
+
+                        <div class="class-card physics">
+
+                            <strong>
+                                General Physics
+                            </strong>
+
+                            <span>
+                                9:00 AM – 11:00 AM
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Physics Lab
+                            </span>
+
+                            <small>
+                                Prof. Garcia
+                            </small>
+
+                        </div>
+
+
+                        <div class="class-card database">
+
+                            <strong>
+                                Database Systems
+                            </strong>
+
+                            <span>
+                                2:00 PM – 4:00 PM
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Lab 205
+                            </span>
+
+                            <small>
+                                Prof. Cruz
+                            </small>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- WEDNESDAY -->
+
+                <div class="day-column today">
+
+
+                    <div class="day-header">
+
+                        <span>
+                            WED
+                        </span>
+
+                        <strong>
+                            19
+                        </strong>
+
+                        <small>
+                            TODAY
+                        </small>
+
+                    </div>
+
+
+                    <div class="day-body">
+
+
+                        <div class="class-card architecture">
+
+                            <strong>
+                                Computer Architecture
+                            </strong>
+
+                            <span>
+                                8:00 AM – 10:00 AM
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Room 204
+                            </span>
+
+                            <small>
+                                Prof. Mendoza
+                            </small>
+
+                        </div>
+
+
+                        <div class="class-card web">
+
+                            <strong>
+                                Web Development
+                            </strong>
+
+                            <span>
+                                1:00 PM – 3:00 PM
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Lab 204
+                            </span>
+
+                            <small>
+                                Prof. Santos
+                            </small>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- THURSDAY -->
+
+                <div class="day-column">
+
+
+                    <div class="day-header">
+
+                        <span>
+                            THU
+                        </span>
+
+                        <strong>
+                            20
+                        </strong>
+
+                    </div>
+
+
+                    <div class="day-body">
+
+
+                        <div class="class-card math">
+
+                            <strong>
+                                Engineering Math
+                            </strong>
+
+                            <span>
+                                8:00 AM – 10:00 AM
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Room 301
+                            </span>
+
+                            <small>
+                                Prof. Reyes
+                            </small>
+
+                        </div>
+
+
+                        <div class="class-card physics">
+
+                            <strong>
+                                General Physics
+                            </strong>
+
+                            <span>
+                                1:00 PM – 3:00 PM
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Physics Lab
+                            </span>
+
+                            <small>
+                                Prof. Garcia
+                            </small>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FRIDAY -->
+
+                <div class="day-column">
+
+
+                    <div class="day-header">
+
+                        <span>
+                            FRI
+                        </span>
+
+                        <strong>
+                            21
+                        </strong>
+
+                    </div>
+
+
+                    <div class="day-body">
+
+
+                        <div class="class-card database">
+
+                            <strong>
+                                Database Systems
+                            </strong>
+
+                            <span>
+                                9:00 AM – 11:00 AM
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Lab 205
+                            </span>
+
+                            <small>
+                                Prof. Cruz
+                            </small>
+
+                        </div>
+
+
+                        <div class="class-card architecture">
+
+                            <strong>
+                                Computer Architecture
+                            </strong>
+
+                            <span>
+                                2:00 PM – 4:00 PM
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Room 204
+                            </span>
+
+                            <small>
+                                Prof. Mendoza
+                            </small>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SATURDAY -->
+
+                <div class="day-column weekend">
+
+
+                    <div class="day-header">
+
+                        <span>
+                            SAT
+                        </span>
+
+                        <strong>
+                            22
+                        </strong>
+
+                    </div>
+
+
+                    <div class="day-body">
+
+
+                        <div class="no-class">
+
+                            <i class="fa-regular fa-face-smile"></i>
+
+                            <span>
+                                No Classes
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SUNDAY -->
+
+                <div class="day-column weekend">
+
+
+                    <div class="day-header">
+
+                        <span>
+                            SUN
+                        </span>
+
+                        <strong>
+                            23
+                        </strong>
+
+                    </div>
+
+
+                    <div class="day-body">
+
+
+                        <div class="no-class">
+
+                            <i class="fa-regular fa-face-smile"></i>
+
+                            <span>
+                                No Classes
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 TODAY'S CLASSES
+            ================================== -->
+
+            <section class="upcoming-section">
+
+
+                <div class="section-title">
+
+                    <div>
+
+                        <h2>
+                            Today's Classes
+                        </h2>
+
+                        <p>
+                            Your classes scheduled for today.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="upcoming-list">
+
+
+                    <div class="upcoming-card">
+
+
+                        <div class="upcoming-time">
+
+                            <strong>
+                                8:00
+                            </strong>
+
+                            <span>
+                                AM
+                            </span>
+
+                        </div>
+
+
+                        <div class="upcoming-line"></div>
+
+
+                        <div class="upcoming-info">
+
+                            <span class="subject-label">
+                                CPE 302
+                            </span>
+
+                            <h3>
+                                Computer Architecture
+                            </h3>
+
+                            <p>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Room 204
+                            </p>
+
+                        </div>
+
+
+                        <span class="class-status">
+                            Upcoming
+                        </span>
+
+
+                    </div>
+
+
+
+                    <div class="upcoming-card">
+
+
+                        <div class="upcoming-time">
+
+                            <strong>
+                                1:00
+                            </strong>
+
+                            <span>
+                                PM
+                            </span>
+
+                        </div>
+
+
+                        <div class="upcoming-line"></div>
+
+
+                        <div class="upcoming-info">
+
+                            <span class="subject-label">
+                                CPE 301
+                            </span>
+
+                            <h3>
+                                Web Development
+                            </h3>
+
+                            <p>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Lab 204
+                            </p>
+
+                        </div>
+
+
+                        <span class="class-status">
+                            Upcoming
+                        </span>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+        </div>
+
+
+    </main>
+
+
+</div>
+
+<script src="../js/dashboard.js"></script>
+</body>
+</html>

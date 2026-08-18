@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Announcements | School Portal</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="../css/announcement.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+    <!-- =================================
+         SIDEBAR
+    ================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="sidebar-logo">
+
+            <div class="logo-icon">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+            </div>
+
+            <div class="logo-text">
+
+                <h2>School</h2>
+
+                <span>PORTAL</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-nav">
+            <!-- Dashboard is outside the html folder -->
+            <a href="../dashboard.html" class="nav-link">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <!-- These are inside the same html folder -->
+            <a href="mySubjects.html" class="nav-link">
+                <i class="fa-solid fa-book-open"></i>
+                <span>My Subjects</span>
+            </a>
+
+            <a href="assignments.html" class="nav-link">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Assignments</span>
+            </a>
+
+            <a href="schedule.html" class="nav-link">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span>Schedule</span>
+            </a>
+
+            <a href="grade.html" class="nav-link">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Grades</span>
+            </a>
+
+            <a href="announcement.html" class="nav-link">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Announcements</span>
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                <i class="fa-solid fa-user"></i>
+                <span>My Profile</span>
+            </a>
+
+            <a href="settings.html" class="nav-link">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+        </nav>
+
+
+        <!-- LOGOUT -->
+
+        <div class="sidebar-bottom">
+
+            <a
+                href="index.html"
+                class="logout"
+            >
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </a>
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =================================
+         MAIN CONTENT
+    ================================== -->
+
+    <main class="main-content">
+
+
+        <!-- TOP HEADER -->
+
+        <header class="top-header">
+
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    placeholder="Search anything..."
+                >
+
+            </div>
+
+
+            <div class="header-right">
+
+
+                <button class="notification-btn">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span></span>
+
+                </button>
+
+
+                <div class="profile">
+
+
+                    <div class="profile-image">
+                        SP
+                    </div>
+
+
+                    <div class="profile-info">
+
+                        <strong>
+                            <p id="welcome"></p>
+                        </strong>
+
+                        <small>
+                            Computer Engineering
+                        </small>
+
+                    </div>
+
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+
+                </div>
+
+
+            </div>
+
+
+        </header>
+
+
+
+        <!-- =================================
+             CONTENT
+        ================================== -->
+
+        <div class="content">
+
+
+            <!-- PAGE HEADER -->
+
+            <section class="page-header">
+
+
+                <div>
+
+                    <span class="page-label">
+                        SCHOOL INFORMATION
+                    </span>
+
+                    <h1>
+                        Announcements
+                    </h1>
+
+                    <p>
+                        Stay updated with the latest school news,
+                        events, and academic notices.
+                    </p>
+
+                </div>
+
+
+                <button class="mark-read">
+
+                    <i class="fa-solid fa-check-double"></i>
+
+                    Mark all as read
+
+                </button>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 FEATURED ANNOUNCEMENT
+            ================================== -->
+
+            <section class="featured-announcement">
+
+
+                <div class="featured-icon">
+
+                    <i class="fa-solid fa-bullhorn"></i>
+
+                </div>
+
+
+                <div class="featured-content">
+
+
+                    <div class="announcement-top">
+
+
+                        <span class="important">
+                            IMPORTANT
+                        </span>
+
+
+                        <span class="pinned">
+
+                            <i class="fa-solid fa-thumbtack"></i>
+
+                            Pinned
+
+                        </span>
+
+
+                    </div>
+
+
+                    <h2>
+                        Midterm Examination Schedule Released
+                    </h2>
+
+
+                    <p>
+                        The official schedule for the upcoming
+                        midterm examinations has been released.
+                        Students are advised to check their
+                        examination dates, rooms, and assigned
+                        schedules.
+                    </p>
+
+
+                    <div class="announcement-meta">
+
+                        <span>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            August 15, 2026
+
+                        </span>
+
+
+                        <span>
+
+                            <i class="fa-regular fa-clock"></i>
+
+                            10:30 AM
+
+                        </span>
+
+
+                        <span>
+
+                            <i class="fa-solid fa-user"></i>
+
+                            Academic Office
+
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+                <button class="view-button">
+
+                    View Details
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 FILTERS
+            ================================== -->
+
+            <section class="announcement-tools">
+
+
+                <div class="filter-tabs">
+
+                    <button class="filter active">
+                        All
+                    </button>
+
+                    <button class="filter">
+                        Academic
+                    </button>
+
+                    <button class="filter">
+                        Events
+                    </button>
+
+                    <button class="filter">
+                        School
+                    </button>
+
+                </div>
+
+
+                <div class="announcement-search">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        placeholder="Search announcements..."
+                    >
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 ANNOUNCEMENT LIST
+            ================================== -->
+
+            <section class="announcement-section">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>
+                            Recent Announcements
+                        </h2>
+
+                        <p>
+                            Latest updates from your school.
+                        </p>
+
+                    </div>
+
+
+                    <span>
+                        8 announcements
+                    </span>
+
+                </div>
+
+
+
+                <!-- ANNOUNCEMENT 1 -->
+
+                <article class="announcement-card unread">
+
+
+                    <div class="announcement-icon blue">
+
+                        <i class="fa-solid fa-book"></i>
+
+                    </div>
+
+
+                    <div class="announcement-body">
+
+
+                        <div class="card-top">
+
+
+                            <span class="category academic">
+                                ACADEMIC
+                            </span>
+
+
+                            <span class="unread-dot"></span>
+
+
+                            <span class="date">
+                                Aug 15, 2026
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            Midterm Examination Guidelines
+                        </h3>
+
+
+                        <p>
+                            Students are reminded to bring their
+                            school ID and required examination
+                            materials during the midterm exams.
+                        </p>
+
+
+                        <div class="card-footer">
+
+                            <span>
+
+                                <i class="fa-solid fa-user"></i>
+
+                                Academic Office
+
+                            </span>
+
+
+                            <button class="read-more">
+
+                                Read More
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
+                        </div>
+
+
+                    </div>
+
+
+                </article>
+
+
+
+                <!-- ANNOUNCEMENT 2 -->
+
+                <article class="announcement-card unread">
+
+
+                    <div class="announcement-icon purple">
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                    </div>
+
+
+                    <div class="announcement-body">
+
+
+                        <div class="card-top">
+
+
+                            <span class="category event">
+                                EVENT
+                            </span>
+
+
+                            <span class="unread-dot"></span>
+
+
+                            <span class="date">
+                                Aug 14, 2026
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            University Foundation Week
+                        </h3>
+
+
+                        <p>
+                            Join us as we celebrate our annual
+                            University Foundation Week featuring
+                            various activities and competitions.
+                        </p>
+
+
+                        <div class="card-footer">
+
+                            <span>
+
+                                <i class="fa-solid fa-user"></i>
+
+                                Student Affairs Office
+
+                            </span>
+
+
+                            <button class="read-more">
+
+                                Read More
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
+                        </div>
+
+
+                    </div>
+
+
+                </article>
+
+
+
+                <!-- ANNOUNCEMENT 3 -->
+
+                <article class="announcement-card">
+
+
+                    <div class="announcement-icon green">
+
+                        <i class="fa-solid fa-building"></i>
+
+                    </div>
+
+
+                    <div class="announcement-body">
+
+
+                        <div class="card-top">
+
+
+                            <span class="category school">
+                                SCHOOL
+                            </span>
+
+
+                            <span class="date">
+                                Aug 13, 2026
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            Library Schedule Update
+                        </h3>
+
+
+                        <p>
+                            The university library will extend
+                            its operating hours during examination
+                            week to accommodate students.
+                        </p>
+
+
+                        <div class="card-footer">
+
+                            <span>
+
+                                <i class="fa-solid fa-user"></i>
+
+                                University Library
+
+                            </span>
+
+
+                            <button class="read-more">
+
+                                Read More
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
+                        </div>
+
+
+                    </div>
+
+
+                </article>
+
+
+
+                <!-- ANNOUNCEMENT 4 -->
+
+                <article class="announcement-card">
+
+
+                    <div class="announcement-icon orange">
+
+                        <i class="fa-solid fa-laptop-code"></i>
+
+                    </div>
+
+
+                    <div class="announcement-body">
+
+
+                        <div class="card-top">
+
+
+                            <span class="category academic">
+                                ACADEMIC
+                            </span>
+
+
+                            <span class="date">
+                                Aug 12, 2026
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            Programming Laboratory Submission
+                        </h3>
+
+
+                        <p>
+                            All students enrolled in Programming
+                            Laboratory are reminded to submit their
+                            final laboratory activity before Friday.
+                        </p>
+
+
+                        <div class="card-footer">
+
+                            <span>
+
+                                <i class="fa-solid fa-user"></i>
+
+                                Computer Engineering Department
+
+                            </span>
+
+
+                            <button class="read-more">
+
+                                Read More
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
+                        </div>
+
+
+                    </div>
+
+
+                </article>
+
+
+
+                <!-- ANNOUNCEMENT 5 -->
+
+                <article class="announcement-card">
+
+
+                    <div class="announcement-icon red">
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    </div>
+
+
+                    <div class="announcement-body">
+
+
+                        <div class="card-top">
+
+
+                            <span class="category important-category">
+                                IMPORTANT
+                            </span>
+
+
+                            <span class="date">
+                                Aug 10, 2026
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            Tuition Payment Deadline
+                        </h3>
+
+
+                        <p>
+                            Students with outstanding balances are
+                            encouraged to settle their accounts before
+                            the stated payment deadline.
+                        </p>
+
+
+                        <div class="card-footer">
+
+                            <span>
+
+                                <i class="fa-solid fa-user"></i>
+
+                                Finance Office
+
+                            </span>
+
+
+                            <button class="read-more">
+
+                                Read More
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
+                        </div>
+
+
+                    </div>
+
+
+                </article>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 LOAD MORE
+            ================================== -->
+
+            <div class="load-more-container">
+
+                <button class="load-more">
+
+                    Load More Announcements
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+    </main>
+
+
+</div>
+
+<script src="../js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Assignments | School Portal</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="../css/assignments.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <div class="dashboard">
+
+
+        <!-- =========================
+             SIDEBAR
+        ========================== -->
+
+        <aside class="sidebar">
+
+
+            <!-- LOGO -->
+
+            <div class="sidebar-logo">
+
+                <div class="logo-icon">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                </div>
+
+                <div class="logo-text">
+
+                    <h2>School</h2>
+
+                    <span>PORTAL</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="sidebar-nav">
+                <!-- Dashboard is outside the html folder -->
+                <a href="../dashboard.html" class="nav-link">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <!-- These are inside the same html folder -->
+                <a href="mySubjects.html" class="nav-link">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>My Subjects</span>
+                </a>
+
+                <a href="assignments.html" class="nav-link">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span>Assignments</span>
+                </a>
+
+                <a href="schedule.html" class="nav-link">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <span>Schedule</span>
+                </a>
+
+                <a href="grade.html" class="nav-link ">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Grades</span>
+                </a>
+
+                <a href="announcement.html" class="nav-link">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    <span>Announcements</span>
+                </a>
+
+                <a href="profile.html" class="nav-link">
+                    <i class="fa-solid fa-user"></i>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="settings.html" class="nav-link">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+
+
+            <!-- LOGOUT -->
+
+            <div class="sidebar-bottom">
+
+                <a
+                    href="index.html"
+                    class="logout"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Logout</span>
+
+                </a>
+
+            </div>
+
+
+        </aside>
+
+
+
+        <!-- =========================
+             MAIN CONTENT
+        ========================== -->
+
+        <main class="main-content">
+
+
+            <!-- TOP HEADER -->
+
+            <header class="top-header">
+
+
+                <div class="search-box">
+
+                    <i
+                        class="fa-solid fa-magnifying-glass"
+                    ></i>
+
+                    <input
+                        type="text"
+                        placeholder="Search anything..."
+                    >
+
+                </div>
+
+
+                <div class="header-right">
+
+
+                    <button class="notification-btn">
+
+                        <i
+                            class="fa-regular fa-bell"
+                        ></i>
+
+                        <span></span>
+
+                    </button>
+
+
+                    <div class="profile">
+
+
+                        <div class="profile-image">
+                           SP
+                        </div>
+
+
+                        <div class="profile-info">
+
+                            <strong>
+                                <p id="welcome"></p>
+                            </strong>
+
+                            <small>
+                                Computer Engineering
+                            </small>
+
+                        </div>
+
+
+                        <i
+                            class="fa-solid fa-chevron-down"
+                        ></i>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </header>
+
+
+
+            <!-- =========================
+                 CONTENT
+            ========================== -->
+
+            <div class="content">
+
+
+                <!-- PAGE HEADER -->
+
+                <section class="page-header">
+
+
+                    <div>
+
+                        <span class="page-label">
+                            ACADEMICS
+                        </span>
+
+                        <h1>
+                            Assignments
+                        </h1>
+
+                        <p>
+                            Keep track of your assignments,
+                            deadlines, and submissions.
+                        </p>
+
+                    </div>
+
+
+                    <button class="calendar-button">
+
+                        <i
+                            class="fa-regular fa-calendar"
+                        ></i>
+
+                        View Calendar
+
+                    </button>
+
+
+                </section>
+
+
+
+                <!-- =========================
+                     ASSIGNMENT SUMMARY
+                ========================== -->
+
+                <section class="summary-grid">
+
+
+                    <!-- TOTAL -->
+
+                    <div class="summary-card">
+
+                        <div class="summary-icon blue">
+
+                            <i
+                                class="fa-solid fa-layer-group"
+                            ></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Total Assignments
+                            </span>
+
+                            <h2>
+                                12
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PENDING -->
+
+                    <div class="summary-card">
+
+                        <div class="summary-icon orange">
+
+                            <i
+                                class="fa-solid fa-clock"
+                            ></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Pending
+                            </span>
+
+                            <h2>
+                                4
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SUBMITTED -->
+
+                    <div class="summary-card">
+
+                        <div class="summary-icon green">
+
+                            <i
+                                class="fa-solid fa-circle-check"
+                            ></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Submitted
+                            </span>
+
+                            <h2>
+                                7
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- OVERDUE -->
+
+                    <div class="summary-card">
+
+                        <div class="summary-icon red">
+
+                            <i
+                                class="fa-solid fa-triangle-exclamation"
+                            ></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Overdue
+                            </span>
+
+                            <h2>
+                                1
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                </section>
+
+
+
+                <!-- =========================
+                     ASSIGNMENT CONTENT
+                ========================== -->
+
+                <section class="assignment-section">
+
+
+                    <!-- SECTION HEADER -->
+
+                    <div class="section-header">
+
+
+                        <div>
+
+                            <h2>
+                                Your Assignments
+                            </h2>
+
+                            <p>
+                                All assignments from your enrolled subjects.
+                            </p>
+
+                        </div>
+
+
+                        <div class="filters">
+
+
+                            <div class="search-assignment">
+
+                                <i
+                                    class="fa-solid fa-magnifying-glass"
+                                ></i>
+
+                                <input
+                                    type="text"
+                                    placeholder="Search assignment..."
+                                >
+
+                            </div>
+
+
+                            <select>
+
+                                <option>
+                                    All Subjects
+                                </option>
+
+                                <option>
+                                    Web Development
+                                </option>
+
+                                <option>
+                                    General Physics
+                                </option>
+
+                                <option>
+                                    Computer Architecture
+                                </option>
+
+                                <option>
+                                    Engineering Mathematics
+                                </option>
+
+                            </select>
+
+
+                            <select>
+
+                                <option>
+                                    All Status
+                                </option>
+
+                                <option>
+                                    Pending
+                                </option>
+
+                                <option>
+                                    Submitted
+                                </option>
+
+                                <option>
+                                    Overdue
+                                </option>
+
+                            </select>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- =========================
+                         ASSIGNMENT LIST
+                    ========================== -->
+
+                    <div class="assignment-list">
+
+
+
+                        <!-- ASSIGNMENT 1 -->
+
+                        <article class="assignment-card">
+
+
+                            <div class="assignment-icon blue">
+
+                                <i
+                                    class="fa-solid fa-code"
+                                ></i>
+
+                            </div>
+
+
+                            <div class="assignment-info">
+
+
+                                <div class="assignment-title-row">
+
+                                    <div>
+
+                                        <span class="subject-name">
+                                            CPE 301 • Web Development
+                                        </span>
+
+                                        <h3>
+                                            Responsive Website Project
+                                        </h3>
+
+                                    </div>
+
+                                    <span class="status pending">
+                                        Pending
+                                    </span>
+
+                                </div>
+
+
+                                <p>
+                                    Create a responsive website
+                                    using HTML and CSS that works
+                                    on desktop, tablet, and mobile.
+                                </p>
+
+
+                                <div class="assignment-meta">
+
+
+                                    <span>
+
+                                        <i
+                                            class="fa-regular fa-calendar"
+                                        ></i>
+
+                                        Due Aug 20, 2026
+
+                                    </span>
+
+
+                                    <span>
+
+                                        <i
+                                            class="fa-regular fa-clock"
+                                        ></i>
+
+                                        4 days remaining
+
+                                    </span>
+
+
+                                    <span class="priority high">
+                                        High Priority
+                                    </span>
+
+
+                                </div>
+
+
+                            </div>
+
+
+                            <a
+                                href="#"
+                                class="view-button"
+                            >
+
+                                View
+
+                                <i
+                                    class="fa-solid fa-arrow-right"
+                                ></i>
+
+                            </a>
+
+
+                        </article>
+
+
+
+                        <!-- ASSIGNMENT 2 -->
+
+                        <article class="assignment-card">
+
+
+                            <div class="assignment-icon purple">
+
+                                <i
+                                    class="fa-solid fa-atom"
+                                ></i>
+
+                            </div>
+
+
+                            <div class="assignment-info">
+
+
+                                <div class="assignment-title-row">
+
+                                    <div>
+
+                                        <span class="subject-name">
+                                            PHY 201 • General Physics
+                                        </span>
+
+                                        <h3>
+                                            Linear Regression Analysis
+                                        </h3>
+
+                                    </div>
+
+                                    <span class="status pending">
+                                        Pending
+                                    </span>
+
+                                </div>
+
+
+                                <p>
+                                    Analyze the given experimental
+                                    data using linear regression and
+                                    interpret the resulting equation.
+                                </p>
+
+
+                                <div class="assignment-meta">
+
+
+                                    <span>
+
+                                        <i
+                                            class="fa-regular fa-calendar"
+                                        ></i>
+
+                                        Due Aug 22, 2026
+
+                                    </span>
+
+
+                                    <span>
+
+                                        <i
+                                            class="fa-regular fa-clock"
+                                        ></i>
+
+                                        6 days remaining
+
+                                    </span>
+
+
+                                    <span class="priority medium">
+                                        Medium Priority
+                                    </span>
+
+
+                                </div>
+
+
+                            </div>
+
+
+                            <a
+                                href="#"
+                                class="view-button"
+                            >
+
+                                View
+
+                                <i
+                                    class="fa-solid fa-arrow-right"
+                                ></i>
+
+                            </a>
+
+
+                        </article>
+
+
+
+                        <!-- ASSIGNMENT 3 -->
+
+                        <article class="assignment-card">
+
+
+                            <div class="assignment-icon green">
+
+                                <i
+                                    class="fa-solid fa-microchip"
+                                ></i>
+
+                            </div>
+
+
+                            <div class="assignment-info">
+
+
+                                <div class="assignment-title-row">
+
+                                    <div>
+
+                                        <span class="subject-name">
+                                            CPE 302 • Computer Architecture
+                                        </span>
+
+                                        <h3>
+                                            CPU Architecture Report
+                                        </h3>
+
+                                    </div>
+
+                                    <span class="status submitted">
+                                        Submitted
+                                    </span>
+
+                                </div>
+
+
+                                <p>
+                                    Submit a technical report
+                                    explaining the major components
+                                    of a modern CPU architecture.
+                                </p>
+
+
+                                <div class="assignment-meta">
+
+
+                                    <span>
+
+                                        <i
+                                            class="fa-regular fa-calendar"
+                                        ></i>
+
+                                        Submitted Aug 14, 2026
+
+                                    </span>
+
+
+                                    <span>
+
+                                        <i
+                                            class="fa-solid fa-check"
+                                        ></i>
+
+                                        Submission received
+
+                                    </span>
+
+
+                                    <span class="grade">
+                                        Grade: 92%
+                                    </span>
+
+
+                                </div>
+
+
+                            </div>
+
+
+                            <a
+                                href="#"
+                                class="view-button"
+                            >
+
+                                View
+
+                                <i
+                                    class="fa-solid fa-arrow-right"
+                                ></i>
+
+                            </a>
+
+
+                        </article>
+
+
+
+                        <!-- ASSIGNMENT 4 -->
+
+                        <article class="assignment-card overdue-card">
+
+
+                            <div class="assignment-icon red">
+
+                                <i
+                                    class="fa-solid fa-calculator"
+                                ></i>
+
+                            </div>
+
+
+                            <div class="assignment-info">
+
+
+                                <div class="assignment-title-row">
+
+                                    <div>
+
+                                        <span class="subject-name">
+                                            MATH 301 • Engineering Mathematics
+                                        </span>
+
+                                        <h3>
+                                            Differential Equations Exercises
+                                        </h3>
+
+                                    </div>
+
+                                    <span class="status overdue">
+                                        Overdue
+                                    </span>
+
+                                </div>
+
+
+                                <p>
+                                    Complete exercises 1–20
+                                    covering first-order
+                                    differential equations.
+                                </p>
+
+
+                                <div class="assignment-meta">
+
+
+                                    <span>
+
+                                        <i
+                                            class="fa-regular fa-calendar"
+                                        ></i>
+
+                                        Due Aug 12, 2026
+
+                                    </span>
+
+
+                                    <span class="danger-text">
+
+                                        <i
+                                            class="fa-solid fa-triangle-exclamation"
+                                        ></i>
+
+                                        4 days overdue
+
+                                    </span>
+
+
+                                    <span class="priority high">
+                                        High Priority
+                                    </span>
+
+
+                                </div>
+
+
+                            </div>
+
+
+                            <a
+                                href="#"
+                                class="view-button"
+                            >
+
+                                View
+
+                                <i
+                                    class="fa-solid fa-arrow-right"
+                                ></i>
+
+                            </a>
+
+
+                        </article>
+
+
+
+                        <!-- ASSIGNMENT 5 -->
+
+                        <article class="assignment-card">
+
+
+                            <div class="assignment-icon teal">
+
+                                <i
+                                    class="fa-solid fa-database"
+                                ></i>
+
+                            </div>
+
+
+                            <div class="assignment-info">
+
+
+                                <div class="assignment-title-row">
+
+                                    <div>
+
+                                        <span class="subject-name">
+                                            CPE 304 • Database Systems
+                                        </span>
+
+                                        <h3>
+                                            SQL Database Design
+                                        </h3>
+
+                                    </div>
+
+                                    <span class="status submitted">
+                                        Submitted
+                                    </span>
+
+                                </div>
+
+
+                                <p>
+                                    Design a relational database
+                                    and create SQL queries for
+                                    the provided scenario.
+                                </p>
+
+
+                                <div class="assignment-meta">
+
+
+                                    <span>
+
+                                        <i
+                                            class="fa-regular fa-calendar"
+                                        ></i>
+
+                                        Submitted Aug 15, 2026
+
+                                    </span>
+
+
+                                    <span>
+
+                                        <i
+                                            class="fa-solid fa-check"
+                                        ></i>
+
+                                        Submission received
+
+                                    </span>
+
+
+                                    <span class="grade">
+                                        Grade: 95%
+                                    </span>
+
+
+                                </div>
+
+
+                            </div>
+
+
+                            <a
+                                href="#"
+                                class="view-button"
+                            >
+
+                                View
+
+                                <i
+                                    class="fa-solid fa-arrow-right"
+                                ></i>
+
+                            </a>
+
+
+                        </article>
+
+
+
+                    </div>
+
+
+                </section>
+
+
+            </div>
+
+
+        </main>
+
+
+    </div>
+
+<script src="../js/dashboard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Login</title>
+
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <main class="login-container">
+        <!-- LEFT SIDE -->
+        <section class="welcome-section">
+            <div class="school-logo">
+                🎓
+            </div>
+            <h1>School Portal</h1>
+            <p>
+                Welcome back! Login to access your
+                student account and school services.
+            </p>
+            <div class="school-message">
+                Learn • Grow • Succeed
+            </div>
+        </section>
+
+        <!-- RIGHT SIDE -->
+        <section class="login-section">
+            <div class="login-card">
+                <h2>Welcome Back!</h2>
+                <p class="subtitle">
+                    Login to your student account
+                </p>
+
+                <form action="#" method="POST">
+                    <!-- EMAIL -->
+                    <div class="input-group">
+                        <label for="email">
+                            School Email
+                        </label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="student@school.edu"
+                            required>
+                    </div>
+
+                    <!-- PASSWORD -->
+                    <div class="input-group">
+                        <label for="password">
+                            Password
+                        </label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            required>
+                    </div>
+
+                    <!-- OPTIONS -->
+                    <div class="login-options">
+                        <label>
+                            <input
+                                type="checkbox"
+                                name="remember">
+                            Remember me
+                        </label>
+                        <a href="#">
+                            Forgot Password?
+                        </a>
+                    </div>
+
+                    <!-- LOGIN BUTTON -->
+                    <button type="submit">
+                        Login
+                    </button>
+                </form>
+
+                <!-- REGISTER LINK -->
+                <p class="register-link">
+                    Don't have an account?
+                    <a href="register.html">
+                        Register
+                    </a>
+                </p>
+            </div>
+        </section>
+    </main>
+    <script src="js/index.js"></script>
+</body>
+</html>

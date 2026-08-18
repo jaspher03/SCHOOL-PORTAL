@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Student Dashboard</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="css/dashboard.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         DASHBOARD WRAPPER
+    ========================== -->
+
+    <div class="dashboard">
+
+
+        <!-- =========================
+             SIDEBAR
+        ========================== -->
+        <aside class="sidebar">
+
+            <!-- LOGO -->
+            <div class="sidebar-logo">
+
+                <div class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <div class="logo-text">
+                    <h2>School</h2>
+                    <span>PORTAL</span>
+                </div>
+
+            </div>
+
+            <!-- NAVIGATION -->
+            <nav class="sidebar-nav">
+
+               
+                <a href="dashboard.html" class="nav-link">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="html/mySubjects.html" class="nav-link">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>My Subjects</span>
+                </a>
+
+                <a href="html/assignments.html" class="nav-link">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span>Assignments</span>
+                    <span class="notification">
+                        4
+                    </span>
+                </a>
+
+                <a href="html/schedule.html" class="nav-link">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <span>Schedule</span>
+                </a>
+
+
+                <a href="html/grade.html" class="nav-link">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Grades</span>
+                </a>
+
+
+                <a href="html/announcement.html" class="nav-link">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    <span>Announcements</span>
+                </a>
+
+                <a href="html/profile.html" class="nav-link">
+                    <i class="fa-solid fa-user"></i>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="html/settings.html" class="nav-link">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+
+
+            <!-- SIDEBAR BOTTOM -->
+            <div class="sidebar-bottom">
+                <a href="/index.html" class="logout">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+
+        <!-- =========================
+             MAIN CONTENT
+        ========================== -->
+        <main class="main-content">
+
+            <!-- TOP HEADER -->
+            <header class="top-header">
+                <div class="mobile-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text"  placeholder="Search anything...">
+                </div>
+
+                <div class="header-right">
+
+                    <button class="notification-btn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span></span>
+                    </button>
+
+                    <div class="profile">
+                        <div class="profile-image">
+                            SP
+                        </div>
+                        <div class="profile-info">
+                            <strong>
+                                <p id="welcome"></p>
+                            </strong>
+
+                            <small>
+                                Computer Engineering
+                            </small>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+
+            <div class="content">
+
+
+                <!-- WELCOME -->
+
+                <section class="welcome-card">
+
+
+                    <div class="welcome-text">
+
+                        <span>
+                            STUDENT DASHBOARD
+                        </span>
+
+                        <h1 id="welcome">
+                            Good morning, Juan! 👋
+                        </h1>
+
+                        <p>
+                            Here's what's happening with
+                            your academic journey today.
+                        </p>
+
+                    </div>
+
+
+                    <div class="welcome-icon">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </div>
+
+                </section>
+
+
+                <!-- STATISTICS -->
+
+                <section class="stats-grid">
+
+
+                    <!-- CARD -->
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon blue">
+
+                            <i class="fa-solid fa-book"></i>
+
+                        </div>
+
+                        <div class="stat-info">
+
+                            <span>
+                                Enrolled Subjects
+                            </span>
+
+                            <h2>8</h2>
+
+                            <small>
+                                This semester
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CARD -->
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon purple">
+
+                            <i class="fa-solid fa-file-circle-check"></i>
+
+                        </div>
+
+                        <div class="stat-info">
+
+                            <span>
+                                Assignments
+                            </span>
+
+                            <h2>12</h2>
+
+                            <small class="warning">
+                                4 due soon
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CARD -->
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon green">
+
+                            <i class="fa-solid fa-chart-line"></i>
+
+                        </div>
+
+                        <div class="stat-info">
+
+                            <span>
+                                Average Grade
+                            </span>
+
+                            <h2>92%</h2>
+
+                            <small class="success">
+                                ↑ 3.2% this term
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CARD -->
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon orange">
+
+                            <i class="fa-solid fa-calendar-check"></i>
+
+                        </div>
+
+                        <div class="stat-info">
+
+                            <span>
+                                Attendance
+                            </span>
+
+                            <h2>96%</h2>
+
+                            <small>
+                                Excellent
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- MAIN GRID -->
+                <section class="dashboard-grid">
+
+
+                    <!-- =========================
+                         TODAY'S SCHEDULE
+                    ========================== -->
+                    <div class="panel schedule-panel">
+
+
+                        <div class="panel-header">
+
+                            <div>
+
+                                <h2>
+                                    Today's Schedule
+                                </h2>
+
+                                <p>
+                                    Monday, August 17
+                                </p>
+
+                            </div>
+
+
+                            <a href="#">
+                                View all
+                            </a>
+
+                        </div>
+
+
+                        <div class="schedule-list">
+
+
+                            <div class="schedule-item">
+
+                                <div class="time">
+                                    08:00 AM
+                                </div>
+
+                                <div class="schedule-line blue-line"></div>
+
+                                <div class="class-info">
+
+                                    <h3>
+                                        Web Development
+                                    </h3>
+
+                                    <p>
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        Computer Lab 2
+                                    </p>
+
+                                    <span>
+                                        Prof. Santos
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="schedule-item">
+
+                                <div class="time">
+                                    10:00 AM
+                                </div>
+
+                                <div class="schedule-line purple-line"></div>
+
+                                <div class="class-info">
+
+                                    <h3>
+                                        General Physics
+                                    </h3>
+
+                                    <p>
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        Room 204
+                                    </p>
+
+                                    <span>
+                                        Prof. Garcia
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="schedule-item">
+
+                                <div class="time">
+                                    01:00 PM
+                                </div>
+
+                                <div class="schedule-line green-line"></div>
+
+                                <div class="class-info">
+
+                                    <h3>
+                                        Computer Architecture
+                                    </h3>
+
+                                    <p>
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        Room 301
+                                    </p>
+
+                                    <span>
+                                        Prof. Reyes
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- =========================
+                         ANNOUNCEMENTS
+                    ========================== -->
+
+                    <div class="panel announcements-panel">
+
+
+                        <div class="panel-header">
+
+                            <div>
+
+                                <h2>
+                                    Announcements
+                                </h2>
+
+                                <p>
+                                    Latest school updates
+                                </p>
+
+                            </div>
+
+                            <a href="#">
+                                See all
+                            </a>
+
+                        </div>
+
+
+                        <div class="announcement-list">
+
+
+                            <div class="announcement">
+
+                                <div class="announcement-icon blue">
+
+                                    <i class="fa-solid fa-bullhorn"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <h3>
+                                        Midterm Examination
+                                    </h3>
+
+                                    <p>
+                                        Midterm exams will begin
+                                        next week.
+                                    </p>
+
+                                    <small>
+                                        2 hours ago
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="announcement">
+
+                                <div class="announcement-icon orange">
+
+                                    <i class="fa-solid fa-calendar"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <h3>
+                                        School Event
+                                    </h3>
+
+                                    <p>
+                                        University foundation day
+                                        is coming soon.
+                                    </p>
+
+                                    <small>
+                                        Yesterday
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="announcement">
+
+                                <div class="announcement-icon green">
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <h3>
+                                        Enrollment Completed
+                                    </h3>
+
+                                    <p>
+                                        Your enrollment has been
+                                        successfully verified.
+                                    </p>
+
+                                    <small>
+                                        2 days ago
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+
+                </section>
+
+
+                <!-- =========================
+                     SUBJECTS
+                ========================== -->
+
+                <section class="panel subjects-panel">
+
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <h2>
+                                My Subjects
+                            </h2>
+
+                            <p>
+                                Current semester subjects
+                            </p>
+
+                        </div>
+
+                        <a href="#">
+                            View subjects
+                        </a>
+
+                    </div>
+
+                    <div class="subjects-grid">
+                        <div class="subject-card">
+                            <div class="subject-top">
+                                <div class="subject-icon blue">
+                                    <i class="fa-solid fa-code"></i>
+                                </div>
+
+                                <span>
+                                    3 Units
+                                </span>
+
+                            </div>
+                            <h3>
+                                Web Development
+                            </h3>
+
+                            <p>
+                                Computer Engineering
+                            </p>
+
+                            <div class="progress">
+                                <div
+                                    class="progress-bar blue-progress"
+                                ></div>
+                            </div>
+                            <div class="subject-bottom">
+
+                                <span>
+                                    Progress
+                                </span>
+                                <strong>
+                                    85%
+                                </strong>
+                            </div>
+                        </div>
+
+
+                        <div class="subject-card">
+                            <div class="subject-top">
+                                <div class="subject-icon purple">
+                                    <i class="fa-solid fa-atom"></i>
+                                </div>
+                                <span>
+                                    3 Units
+                                </span>
+
+                            </div>
+                            <h3>
+                                General Physics
+                            </h3>
+
+                            <p>
+                                Computer Engineering
+                            </p>
+
+                            <div class="progress">
+                                <div
+                                    class="progress-bar purple-progress"
+                                ></div>
+                            </div>
+
+                            <div class="subject-bottom">
+                                <span>
+                                    Progress
+                                </span>
+
+                                <strong>
+                                    72%
+                                </strong>
+                            </div>
+                        </div>
+
+                        <div class="subject-card">
+                            <div class="subject-top">
+                                <div class="subject-icon green">
+                                    <i class="fa-solid fa-microchip"></i>
+                                </div>
+                                <span>
+                                    3 Units
+                                </span>
+                            </div>
+                            <h3>
+                                Computer Architecture
+                            </h3>
+                            <p>
+                                Computer Engineering
+                            </p>
+
+                            <div class="progress">
+                                <div
+                                    class="progress-bar green-progress"
+                                ></div>
+                            </div>
+
+                            <div class="subject-bottom">
+                                <span>
+                                    Progress
+                                </span>
+
+                                <strong>
+                                    91%
+                                </strong>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
